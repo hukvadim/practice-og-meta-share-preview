@@ -4,6 +4,12 @@
 
 Slug: `og-meta-share-preview`. Версія матеріалів: `1.3.0`.
 
+## Рішення
+
+Гілка `main` містить виконане завдання: https://hukvadim.github.io/practice-og-meta-share-preview/
+Чисті стартові файли — у тезі [v1.3.0](https://github.com/hukvadim/practice-og-meta-share-preview/tree/v1.3.0).
+Стан робіт — `PROGRESS.md`, докази перевірок — `devguide/verification.md`.
+
 ## Стандарти DevGuide
 Спільні правила виконання, перевірки, паспорта рішення, прев'ю та здачі:
 https://github.com/hukvadim/devguide-practice-standard/blob/main/v1/AGENTS.md

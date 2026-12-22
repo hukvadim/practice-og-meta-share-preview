@@ -1,0 +1,43 @@
+{
+  "$schema": "https://raw.githubusercontent.com/hukvadim/devguide-practice-standard/main/v1/solution.schema.json",
+  "schemaVersion": 1,
+  "task": { "slug": "og-meta-share-preview", "version": "1.3.0" },
+  "summary": "Чотири сторінки майстерні отримали власні назви й описи, canonical, Open Graph і Twitter Card. Додано картинку для посилання 1200×630 і фавікони, сайт опубліковано на GitHub Pages. Дизайн не змінено.",
+  "startedAt": "2026-12-22",
+  "finishedAt": "2026-12-22",
+  "links": { "demo": "https://hukvadim.github.io/practice-og-meta-share-preview/" },
+  "media": {
+    "preview": {
+      "src": "devguide/media/preview.webp",
+      "alt": "Головна сторінка сайту РемонтТех Львів на комп'ютері",
+      "kind": "site"
+    },
+    "gallery": [
+      { "src": "devguide/media/share.webp", "alt": "Картинка для посилання 1200×630: РемонтТех Львів, діагностика та ремонт техніки", "kind": "image" },
+      { "src": "devguide/media/prices.webp", "alt": "Сторінка з орієнтовними цінами на комп'ютері", "kind": "site" },
+      { "src": "devguide/media/mobile.webp", "alt": "Головна сторінка на телефоні шириною 390 px, на всю висоту", "kind": "mobile" }
+    ]
+  },
+  "ai": { "models": ["Claude Opus 5.6"], "agents": ["Claude Code"] },
+  "tools": ["GitHub Pages", "Playwright", "sharp"],
+  "checks": [
+    { "id": "site-navigation", "title": "Усі 4 сторінки відкриваються, меню працює, дизайн не змінено", "status": "passed", "evidence": "devguide/verification.md#site-navigation" },
+    { "id": "unique-metadata", "title": "Унікальні title й description у межах довжини, без дублів", "status": "passed", "evidence": "devguide/verification.md#unique-metadata" },
+    { "id": "social-metadata", "title": "На всіх сторінках повний набір canonical, Open Graph і Twitter Card", "status": "passed", "evidence": "devguide/verification.md#social-metadata" },
+    { "id": "share-image-icons", "title": "Картинка й іконки: формати, розміри й вага; фавікон видно у вкладці", "status": "manual", "evidence": "devguide/verification.md#share-image-icons" },
+    { "id": "https-links", "title": "HTTPS-адреси сторінок і ресурсів відповідають реальним URL", "status": "passed", "evidence": "devguide/verification.md#https-links" },
+    { "id": "messenger-preview", "title": "Реальна картка в Telegram або Viber", "status": "manual", "evidence": "devguide/verification.md#messenger-preview" }
+  ],
+  "highlights": [
+    "Змінено лише <head>: стилі та вміст <body> збігаються зі стартовими файлами байт у байт.",
+    "share.png важить 22 КБ при ліміті 300 КБ і зроблена з шаблону клієнта share-source.svg."
+  ],
+  "tips": [
+    "Спершу дізнайся справжню адресу сайту, а вже потім вписуй canonical, og:url і og:image: відносні адреси месенджер не зрозуміє.",
+    "Після зміни картинки месенджер може показувати стару версію з кешу."
+  ],
+  "limitations": [
+    "Картку в Telegram і Viber людина ще не перевірила.",
+    "Текст на картинці один для всіх чотирьох сторінок; відрізняються назва й опис."
+  ]
+}
