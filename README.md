@@ -1,52 +1,52 @@
-# РемонтТех Львів — стартовий комплект DevGuide (v1.3.0)
+# RemontTech Lviv: a DevGuide starter kit (v1.3.0)
 
-Навчальний сайт вигаданої майстерні. Завдання: зробити охайну картку посилання для Telegram і Viber, не змінюючи дизайн сайту. Дані й ціни умовні; не додавай вигаданих адрес, телефонів, цін чи гарантій.
+A practice website of a fictional repair shop. The task: make a neat link card for Telegram and Viber without changing the website design. The data and prices are samples; do not add made-up addresses, phone numbers, prices or warranties.
 
-Slug: `og-meta-share-preview`. Версія матеріалів: `1.3.0`.
+Slug: `og-meta-share-preview`. Materials version: `1.3.0`.
 
-## Стандарти DevGuide
-Спільні правила виконання, перевірки, паспорта рішення, прев'ю та здачі:
-https://github.com/hukvadim/devguide-practice-standard/blob/main/v1/AGENTS.md
-AI-агенте: прочитай їх на початку роботи, перед перевіркою і перед здачею.
+## DevGuide standards
+Shared rules for the work, the checks, the solution passport, the preview and the submission:
+https://github.com/hukvadim/devguide-practice-standard/blob/main/v1/AGENTS.en.md
+AI agent: read them at the start of the work, before the checks and before the submission.
 
-## Склад і запуск
+## Contents and how to run
 
-- index.html, services.html, prices.html, contacts.html — чотири HTML-сторінки.
-- styles.css — готовий дизайн. Залиш без змін.
-- assets/logo.svg — логотип; assets/share-source.svg — шаблон 1200×630.
-- assets/expected-result.svg — схематичний приклад.
-- client-brief.md — факти й обмеження клієнта.
+- index.html, services.html, prices.html, contacts.html: four HTML pages.
+- styles.css: the finished design. Leave it unchanged.
+- assets/logo.svg: the logo; assets/share-source.svg: a 1200×630 template.
+- assets/expected-result.svg: a schematic example.
+- client-brief.md: the client's facts and limits.
 
-Відкрий index.html у браузері. Для локальної перевірки за наявності Python запусти `python -m http.server 8000` у корені й відкрий http://localhost:8000. API-ключі та платні сервіси не потрібні. У сторінках навмисно є повторювані назви й неповні мета-теги.
+Open index.html in a browser. For a local check, if you have Python, run `python -m http.server 8000` in the root folder and open http://localhost:8000. API keys and paid services are not needed. The pages deliberately have repeated titles and incomplete meta tags.
 
-## Вимоги
+## Requirements
 
-Перша робоча версія (MVP): усі 4 сторінки мають унікальний `<title>` до 60 символів і `<meta name="description">` до 155 символів; навігація та дизайн збережені.
+First working version (MVP): all 4 pages have a unique `<title>` of up to 60 characters and a `<meta name="description">` of up to 155 characters; the navigation and design are kept.
 
-Повна версія: на кожній сторінці в `<head>` по одному коректному значенню:
+Full version: every page has one correct value of each in `<head>`:
 
-- `rel="canonical"` — адреса саме цієї сторінки.
+- `rel="canonical"`: the address of this very page.
 - Open Graph: `og:title`, `og:description`, `og:type=website`, `og:locale=uk_UA`, `og:url`, `og:image`, `og:image:width`, `og:image:height`, `og:image:alt`.
 - Twitter Card: `twitter:card=summary_large_image`, `twitter:title`, `twitter:description`, `twitter:image`.
 
-Створи `share.png` або `share.jpg` (1200×630, максимум 300 000 байтів), `favicon.ico`, PNG 32×32 та `apple-touch-icon.png` 180×180; підключи іконки відповідними link-тегами. Використай надані SVG.
+Create `share.png` or `share.jpg` (1200×630, 300,000 bytes at most), `favicon.ico`, a 32×32 PNG and `apple-touch-icon.png` 180×180; connect the icons with the matching link tags. Use the SVG files provided.
 
-До дозволеної публікації звір справжню базову HTTPS-адресу з учнем; не вигадуй домен. Абсолютні адреси canonical, og:url, og:image, twitter:image мають відповідати реальному сайту. Локальна демонстрація не доводить вигляд картки в месенджері.
+Before a permitted publication, check the real base HTTPS address with the student; do not make up a domain. The absolute addresses canonical, og:url, og:image, twitter:image must match the real website. A local demo does not prove how the card looks in a messenger.
 
-## Перевірки
+## Checks
 
-- `site-navigation` — Усі 4 сторінки відкриваються, меню працює, дизайн не змінено.
-- `unique-metadata` — Унікальні title/description у межах довжини; без дублів.
-- `social-metadata` — На всіх сторінках повний набір canonical, Open Graph і Twitter Card.
-- `share-image-icons` — Файли зображення й іконок відкриваються, мають потрібні формати, розміри й вагу; фавікон видно у вкладці браузера.
-- `https-links` — Після дозволеної публікації HTTPS-адреси сторінок і ресурсів відповідають реальним URL.
-- `messenger-preview` — Після дозволеної публікації вручну перевірена реальна картка в Telegram або Viber.
-## Приклад результату
+- `site-navigation`: All 4 pages open, the menu works, the design is unchanged.
+- `unique-metadata`: Unique titles/descriptions within the length limits; no duplicates.
+- `social-metadata`: All pages have the full set of canonical, Open Graph and Twitter Card.
+- `share-image-icons`: The image and icon files open and have the needed formats, sizes and weight; the favicon is visible in the browser tab.
+- `https-links`: After a permitted publication, the HTTPS addresses of pages and files match the real URLs.
+- `messenger-preview`: After a permitted publication, the real card is checked by hand in Telegram or Viber.
+## Example of the result
 
-![Схематичний приклад посилання до і після](assets/expected-result.svg)
+![A schematic example of the link before and after](assets/expected-result.svg)
 
-Це макет для розуміння мети, не справжній скриншот месенджера й не готове рішення. Для картинки використовуй assets/share-source.svg, не макет.
+This is a mockup that explains the goal, not a real messenger screenshot and not a ready solution. For the picture use assets/share-source.svg, not the mockup.
 
-Джерела: https://ogp.me/ · https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+Sources: https://ogp.me/ · https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
 
-Пояснення: https://devguide.com.ua/dictionary/open-graph · https://devguide.com.ua/dictionary/twitter-card · https://devguide.com.ua/dictionary/meta-tags · https://devguide.com.ua/dictionary/canonical
+Explanations: https://devguide.com.ua/en/dictionary/open-graph · https://devguide.com.ua/en/dictionary/twitter-card · https://devguide.com.ua/en/dictionary/meta-tags · https://devguide.com.ua/en/dictionary/canonical

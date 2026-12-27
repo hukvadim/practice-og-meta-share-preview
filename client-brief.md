@@ -1,10 +1,10 @@
-# Вихідні дані
+# Source data
 
-- Бренд: РемонтТех Львів (вигаданий).
-- Послуги: діагностика, ремонт ноутбуків, смартфонів і планшетів.
-- Місто: Львів.
-- Навігація: головна, послуги, ціни, контакти.
-- Ціни: умовні, зазначені лише на prices.html. Не додавати гарантії, акції, реальні телефони, адреси або факти, яких немає у стартових матеріалах.
-- Мета: коректні унікальні метадані та зображення для прев'ю посилань, зберегти дизайн.
-- Базовий URL: визначається після вибору власного публічного HTTPS-хостингу. Не вигадувати адресу; локально тестувати структуру, остаточні URL замінити перед публікацією.
+- Brand: RemontTech Lviv (fictional).
+- Services: diagnostics, repair of laptops, smartphones and tablets.
+- City: Lviv.
+- Navigation: home, services, prices, contacts.
+- Prices: samples, given only on prices.html. Do not add warranties, special offers, real phone numbers, addresses or facts that are not in the starter materials.
+- Goal: correct unique metadata and images for link previews, keep the design.
+- Base URL: set after you choose your own public HTTPS hosting. Do not make up an address; test the structure locally, replace with the final URLs before publishing.
 
