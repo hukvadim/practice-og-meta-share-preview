@@ -77,12 +77,12 @@
   "ai": { "models": ["Claude Opus 5.6"], "agents": ["Claude Code"] },
   "tools": ["GitHub Pages", "Playwright", "sharp"],
   "checks": [
-    { "id": "site-navigation", "title": "Усі 4 сторінки відкриваються, меню працює, дизайн не змінено", "status": "passed", "evidence": "devguide/verification.md#site-navigation" },
-    { "id": "unique-metadata", "title": "Унікальні title й description у межах довжини, без дублів", "status": "passed", "evidence": "devguide/verification.md#unique-metadata" },
-    { "id": "social-metadata", "title": "На всіх сторінках повний набір canonical, Open Graph і Twitter Card", "status": "passed", "evidence": "devguide/verification.md#social-metadata" },
-    { "id": "share-image-icons", "title": "Картинка й іконки: формати, розміри й вага; фавікон видно у вкладці", "status": "manual", "evidence": "devguide/verification.md#share-image-icons" },
-    { "id": "https-links", "title": "HTTPS-адреси сторінок і ресурсів відповідають реальним URL", "status": "passed", "evidence": "devguide/verification.md#https-links" },
-    { "id": "messenger-preview", "title": "Реальна картка в Telegram або Viber", "status": "manual", "evidence": "devguide/verification.md#messenger-preview" }
+    { "id": "site-navigation", "title": "Усі 4 сторінки відкриваються, меню працює, дизайн не змінено", "question": "Сайт працює як раніше?", "answer": "Усі 4 сторінки відкриваються, меню працює, дизайн той самий.", "status": "passed", "evidence": "devguide/verification.md#site-navigation" },
+    { "id": "unique-metadata", "title": "Унікальні title й description у межах довжини, без дублів", "question": "Назви сторінок різні?", "answer": "Чотири назви й чотири описи без повторів.", "status": "passed", "evidence": "devguide/verification.md#unique-metadata" },
+    { "id": "social-metadata", "title": "На всіх сторінках повний набір canonical, Open Graph і Twitter Card", "question": "Картці вистачає даних?", "answer": "Назва, опис, картинка й адреса є на кожній сторінці.", "status": "passed", "evidence": "devguide/verification.md#social-metadata" },
+    { "id": "share-image-icons", "title": "Картинка й іконки: формати, розміри й вага; фавікон видно у вкладці", "question": "Іконку видно у вкладці?", "answer": "Файли готові, очима ще не перевіряли.", "status": "manual", "evidence": "devguide/verification.md#share-image-icons" },
+    { "id": "https-links", "title": "HTTPS-адреси сторінок і ресурсів відповідають реальним URL", "question": "Адреси справжні?", "answer": "Усі відкриваються на опублікованому сайті.", "status": "passed", "evidence": "devguide/verification.md#https-links" },
+    { "id": "messenger-preview", "title": "Реальна картка в Telegram або Viber", "question": "Картка є в месенджері?", "answer": "Треба надіслати посилання собі й подивитись.", "status": "manual", "evidence": "devguide/verification.md#messenger-preview" }
   ],
   "highlights": [
     "Змінено лише <head>: стилі та вміст <body> збігаються зі стартовими файлами байт у байт.",
